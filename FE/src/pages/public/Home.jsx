@@ -1,0 +1,1 @@
+import {Link} from 'react-router-dom';export default ()=> <main><section className="bg-maroon px-6 py-20 text-center text-white"><h1 className="text-4xl font-bold">OCAI Awards 2026</h1><p className="my-4">Recognising exceptional people and meaningful impact.</p><Link className="bg-gold" to="/awards">Explore Awards</Link></section></main>;

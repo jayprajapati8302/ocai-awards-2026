@@ -1,0 +1,1 @@
+import {useEffect,useState} from 'react';import api from '../../api/client';export default function AdminUsers(){const [x,setX]=useState();useEffect(()=>api.get('/admin/users').then(r=>setX(r.data)),[]);return <main className="p-6"><h1 className="text-2xl font-bold">User Management</h1>{x?.data.map(u=><div className="card my-2" key={u._id}>{u.name} — {u.email}</div>)}</main>}

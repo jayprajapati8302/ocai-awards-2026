@@ -1,0 +1,2 @@
+import mongoose from 'mongoose';
+const schema=new mongoose.Schema({title:{type:String,required:true,unique:true,trim:true},slug:{type:String,required:true,unique:true},description:{type:String,required:true},eligibilityCriteria:{type:[String],default:[]},isActive:{type:Boolean,default:true}},{timestamps:true}); schema.pre('validate',function(){if(this.isModified('title'))this.slug=this.title.toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'');}); export const Award=mongoose.model('Award',schema);

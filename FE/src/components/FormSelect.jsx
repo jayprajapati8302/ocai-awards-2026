@@ -1,0 +1,1 @@
+export default function FormSelect({label,error,children,...p}){return <label className="label">{label}<select className="input" {...p}>{children}</select>{error&&<small className="text-red-600">{error.message}</small>}</label>}

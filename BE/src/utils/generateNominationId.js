@@ -1,0 +1,1 @@
+import {Counter} from '../models/Counter.js'; export const generateNominationId=async()=>{const counter=await Counter.findByIdAndUpdate('nominationId',{$inc:{sequence:1}},{new:true,upsert:true,setDefaultsOnInsert:true});return `OCAI-2026-${String(counter.sequence).padStart(6,'0')}`;};

@@ -1,0 +1,1 @@
+{"name":"ocai-awards-2026","private":true,"scripts":{"install:all":"npm install --prefix be && npm install --prefix fe","dev":"concurrently \"npm run dev --prefix be\" \"npm run dev --prefix fe\"","seed":"npm run seed --prefix be","test":"npm run test --prefix be && npm run test --prefix fe"},"devDependencies":{"concurrently":"^9.1.2"}}

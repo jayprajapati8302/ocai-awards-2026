@@ -1,0 +1,1 @@
+import {Router} from 'express';import {create,mine,nominationSchema} from '../controllers/nominationController.js';import {authenticate} from '../middleware/auth.js';import {validate} from '../middleware/validate.js';const r=Router();r.use(authenticate);r.post('/',validate(nominationSchema),create);r.get('/me',mine);export default r;
