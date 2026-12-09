@@ -1,0 +1,4 @@
+.bg-gradient-to-br.from-deepMaroon{background:linear-gradient(135deg,#2E0820 0%,#4A0E2E 60%,#6B1745 100%)}
+.bg-gradient-to-br.from-deepMaroon .relative:not(.absolute){z-index:10}
+.bg-gradient-to-br.from-deepMaroon p.text-white\/75{color:#F3E3C3}
+.bg-maroon.text-white{background-color:#4A0E2E}
