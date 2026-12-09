@@ -1,0 +1,1 @@
+export default function SectionHeading({eyebrow,title,copy,center=false}){return <div className={`${center?'mx-auto text-center':''} max-w-2xl`}><p className="mb-2 text-xs font-bold uppercase tracking-[.2em] text-gold">{eyebrow}</p><h2 className="font-display text-3xl font-semibold text-brand sm:text-4xl">{title}</h2>{copy&&<p className="mt-3 text-slate-600">{copy}</p>}</div>}

@@ -1,1 +1,1 @@
-export default {content:['./index.html','./src/**/*.{js,jsx}'],theme:{extend:{colors:{maroon:'#4A0E2E',gold:'#C8862A'}}},plugins:[]};
+export default {content:['./index.html','./src/**/*.{js,jsx,ts,tsx}'],theme:{extend:{colors:{brand:'#4A0E2E',deepMaroon:'#2E0820',gold:'#C8862A',lightGold:'#F3E3C3',cream:'#FBF8F4',maroon:'#4A0E2E'},fontFamily:{display:['Playfair Display','serif'],sans:['Inter','sans-serif']}}},plugins:[]};
